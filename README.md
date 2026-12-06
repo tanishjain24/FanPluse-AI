@@ -7,6 +7,9 @@ FanPulse AI is an AI-powered cricket companion designed to help sports fans disc
 Built as part of the **Dream11 Assignment Round**, FanPulse AI combines fan opinions with AI-powered cricket analysis to create a more interactive and engaging matchday experience.
 
 ---
+## 🚀 Live Demo
+
+[Experience FanPulse AI](https://fan-pluse-ai-omega.vercel.app)
 
 ## 🎯 Problem Statement
 
